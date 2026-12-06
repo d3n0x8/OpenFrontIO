@@ -98,7 +98,7 @@
     "msgpack5": "^6.0.2",
     "nanoid": "^5.0.9",
     "node-addon-api": "^8.1.0",
-    "node-gyp": "^10.2.0",
+    "node-gyp": "^13.1.0",
     "obscenity": "^0.4.3",
     "page": "^1.11.6",
     "pg": "^8.13.3",
