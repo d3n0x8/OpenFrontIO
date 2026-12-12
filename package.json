@@ -103,7 +103,7 @@
     "page": "^1.11.6",
     "pg": "^8.13.3",
     "priority-queue-typescript": "^1.0.1",
-    "protobufjs": "^7.3.2",
+    "protobufjs": "^7.6.6",
     "pureimage": "^0.4.13",
     "raphael": "^2.3.0",
     "rate-limiter-flexible": "^5.0.5",
